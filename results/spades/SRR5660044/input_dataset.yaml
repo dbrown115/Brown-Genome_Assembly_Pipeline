@@ -1,0 +1,7 @@
+- "left reads":
+  - "/home/dbrown35/hcmv_pipeline/Brown-Genome_Assembly_Pipeline/results/mapped_fastq/SRR5660044_1.fastq"
+  "number": !!int "1"
+  "orientation": "fr"
+  "right reads":
+  - "/home/dbrown35/hcmv_pipeline/Brown-Genome_Assembly_Pipeline/results/mapped_fastq/SRR5660044_2.fastq"
+  "type": "paired-end"

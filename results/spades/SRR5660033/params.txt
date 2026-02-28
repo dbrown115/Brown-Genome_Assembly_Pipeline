@@ -1,0 +1,33 @@
+Command line: /usr/libexec/spades/spades.py	-1	/home/dbrown35/hcmv_pipeline/Brown-Genome_Assembly_Pipeline/results/mapped_fastq/SRR5660033_1.fastq	-2	/home/dbrown35/hcmv_pipeline/Brown-Genome_Assembly_Pipeline/results/mapped_fastq/SRR5660033_2.fastq	--only-assembler	-k	99	-o	/home/dbrown35/hcmv_pipeline/Brown-Genome_Assembly_Pipeline/results/spades/SRR5660033	
+
+System information:
+  SPAdes version: 3.15.5
+  Python version: 3.12.3
+  OS: Linux-6.8.0-90-generic-x86_64-with-glibc2.39
+
+Output dir: /home/dbrown35/hcmv_pipeline/Brown-Genome_Assembly_Pipeline/results/spades/SRR5660033
+Mode: ONLY assembling (without read error correction)
+Debug mode is turned OFF
+
+Dataset parameters:
+  Standard mode
+  For multi-cell/isolate data we recommend to use '--isolate' option; for single-cell MDA data use '--sc'; for metagenomic data use '--meta'; for RNA-Seq use '--rna'.
+  Reads:
+    Library number: 1, library type: paired-end
+      orientation: fr
+      left reads: ['/home/dbrown35/hcmv_pipeline/Brown-Genome_Assembly_Pipeline/results/mapped_fastq/SRR5660033_1.fastq']
+      right reads: ['/home/dbrown35/hcmv_pipeline/Brown-Genome_Assembly_Pipeline/results/mapped_fastq/SRR5660033_2.fastq']
+      interlaced reads: not specified
+      single reads: not specified
+      merged reads: not specified
+Assembly parameters:
+  k: [99]
+  Repeat resolution is enabled
+  Mismatch careful mode is turned OFF
+  MismatchCorrector will be SKIPPED
+  Coverage cutoff is turned OFF
+Other parameters:
+  Dir for temp files: /home/dbrown35/hcmv_pipeline/Brown-Genome_Assembly_Pipeline/results/spades/SRR5660033/tmp
+  Threads: 16
+  Memory limit (in Gb): 250
+

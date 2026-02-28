@@ -1,0 +1,92 @@
+Building DAG of jobs...
+Using shell: /usr/bin/bash
+Provided cores: 4
+Rules claiming more threads will be scaled down.
+Job stats:
+job                     count
+--------------------  -------
+all                         1
+blast_longest_contig        4
+generate_report             1
+total                       6
+
+Select jobs to execute...
+
+[Fri Feb 27 20:35:42 2026]
+rule blast_longest_contig:
+    input: results/spades/SRR5660033/contigs.fasta
+    output: results/blast/SRR5660033_blast.txt
+    jobid: 21
+    reason: Code has changed since last execution
+    wildcards: sample=SRR5660033
+    resources: tmpdir=/tmp
+
+
+[Fri Feb 27 20:35:42 2026]
+rule blast_longest_contig:
+    input: results/spades/SRR5660030/contigs.fasta
+    output: results/blast/SRR5660030_blast.txt
+    jobid: 20
+    reason: Code has changed since last execution
+    wildcards: sample=SRR5660030
+    resources: tmpdir=/tmp
+
+
+[Fri Feb 27 20:35:42 2026]
+rule blast_longest_contig:
+    input: results/spades/SRR5660045/contigs.fasta
+    output: results/blast/SRR5660045_blast.txt
+    jobid: 23
+    reason: Code has changed since last execution
+    wildcards: sample=SRR5660045
+    resources: tmpdir=/tmp
+
+
+[Fri Feb 27 20:35:42 2026]
+rule blast_longest_contig:
+    input: results/spades/SRR5660044/contigs.fasta
+    output: results/blast/SRR5660044_blast.txt
+    jobid: 22
+    reason: Code has changed since last execution
+    wildcards: sample=SRR5660044
+    resources: tmpdir=/tmp
+
+[Fri Feb 27 20:35:42 2026]
+[Fri Feb 27 20:35:42 2026]
+Error in rule blast_longest_contig:
+    jobid: 21
+    input: results/spades/SRR5660033/contigs.fasta
+    output: results/blast/SRR5660033_blast.txt
+    shell:
+        mkdir -p results/blast && python scripts/get_longest_contig.py results/spades/SRR5660033/contigs.fasta longest_contig.fasta && python scripts/run_blast.py longest_contig.fasta results/blast/SRR5660033_blast.txt
+        (one of the commands exited with non-zero exit code; note that snakemake uses bash strict mode!)
+
+Error in rule blast_longest_contig:
+    jobid: 20
+    input: results/spades/SRR5660030/contigs.fasta
+    output: results/blast/SRR5660030_blast.txt
+    shell:
+        mkdir -p results/blast && python scripts/get_longest_contig.py results/spades/SRR5660030/contigs.fasta longest_contig.fasta && python scripts/run_blast.py longest_contig.fasta results/blast/SRR5660030_blast.txt
+        (one of the commands exited with non-zero exit code; note that snakemake uses bash strict mode!)
+
+[Fri Feb 27 20:35:42 2026]
+Error in rule blast_longest_contig:
+    jobid: 23
+    input: results/spades/SRR5660045/contigs.fasta
+    output: results/blast/SRR5660045_blast.txt
+    shell:
+        mkdir -p results/blast && python scripts/get_longest_contig.py results/spades/SRR5660045/contigs.fasta longest_contig.fasta && python scripts/run_blast.py longest_contig.fasta results/blast/SRR5660045_blast.txt
+        (one of the commands exited with non-zero exit code; note that snakemake uses bash strict mode!)
+
+[Fri Feb 27 20:35:42 2026]
+Error in rule blast_longest_contig:
+    jobid: 22
+    input: results/spades/SRR5660044/contigs.fasta
+    output: results/blast/SRR5660044_blast.txt
+    shell:
+        mkdir -p results/blast && python scripts/get_longest_contig.py results/spades/SRR5660044/contigs.fasta longest_contig.fasta && python scripts/run_blast.py longest_contig.fasta results/blast/SRR5660044_blast.txt
+        (one of the commands exited with non-zero exit code; note that snakemake uses bash strict mode!)
+
+Shutting down, this might take some time.
+Exiting because a job execution failed. Look above for error message
+Complete log: .snakemake/log/2026-02-27T203541.584057.snakemake.log

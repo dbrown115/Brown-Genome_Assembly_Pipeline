@@ -1,0 +1,6 @@
+
+=== Error correction and assembling warnings:
+ * 0:00:01.745     5M / 62M   WARN    General                 (kmer_coverage_model.cpp   : 218)   Too many erroneous kmers, the estimates might be unreliable
+ * 0:00:08.648     5M / 62M   WARN    General                 (kmer_coverage_model.cpp   : 327)   Valley value was estimated improperly, reset to 6
+ * 0:00:08.648     5M / 62M   WARN    General                 (kmer_coverage_model.cpp   : 366)   Failed to determine erroneous kmer threshold. Threshold set to: 6
+======= Warnings saved to /home/dbrown35/hcmv_pipeline/Brown-Genome_Assembly_Pipeline/results/spades/SRR5660045/warnings.log

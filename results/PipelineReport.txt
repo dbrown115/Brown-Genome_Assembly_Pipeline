@@ -1,0 +1,16 @@
+In the assembly of sample SRR5660030, there are 11 contigs > 1000 bp and 16825 total bp
+In the assembly of sample SRR5660033, there are 11 contigs > 1000 bp and 14761 total bp
+In the assembly of sample SRR5660044, there are 11 contigs > 1000 bp and 16225 total bp
+In the assembly of sample SRR5660045, there are 14 contigs > 1000 bp and 18828 total bp
+SRR5660030:
+sacc	pident	length	qstart	qend	sstart	send	bitscore	evalue	stitle
+NC_006273.2	98.643	1768	1	1768	179978	178212	3131	0.0	NC_006273.2 Human herpesvirus 5 strain Merlin, complete genome
+SRR5660033:
+sacc	pident	length	qstart	qend	sstart	send	bitscore	evalue	stitle
+NC_006273.2	98.643	1768	1	1768	179978	178212	3131	0.0	NC_006273.2 Human herpesvirus 5 strain Merlin, complete genome
+SRR5660044:
+sacc	pident	length	qstart	qend	sstart	send	bitscore	evalue	stitle
+NC_006273.2	98.643	1768	1	1768	179978	178212	3131	0.0	NC_006273.2 Human herpesvirus 5 strain Merlin, complete genome
+SRR5660045:
+sacc	pident	length	qstart	qend	sstart	send	bitscore	evalue	stitle
+NC_006273.2	98.643	1768	1	1768	179978	178212	3131	0.0	NC_006273.2 Human herpesvirus 5 strain Merlin, complete genome

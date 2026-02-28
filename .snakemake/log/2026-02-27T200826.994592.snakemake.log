@@ -1,0 +1,120 @@
+Building DAG of jobs...
+Using shell: /usr/bin/bash
+Provided cores: 4
+Rules claiming more threads will be scaled down.
+Job stats:
+job                     count
+--------------------  -------
+all                         1
+blast_longest_contig        4
+contig_stats                2
+generate_report             1
+total                       8
+
+Select jobs to execute...
+
+[Fri Feb 27 20:08:27 2026]
+rule blast_longest_contig:
+    input: results/spades/SRR5660033/contigs.fasta
+    output: results/blast/SRR5660033_blast.txt
+    jobid: 21
+    reason: Missing output files: results/blast/SRR5660033_blast.txt
+    wildcards: sample=SRR5660033
+    resources: tmpdir=/tmp
+
+
+[Fri Feb 27 20:08:27 2026]
+rule blast_longest_contig:
+    input: results/spades/SRR5660030/contigs.fasta
+    output: results/blast/SRR5660030_blast.txt
+    jobid: 20
+    reason: Missing output files: results/blast/SRR5660030_blast.txt
+    wildcards: sample=SRR5660030
+    resources: tmpdir=/tmp
+
+
+[Fri Feb 27 20:08:27 2026]
+rule blast_longest_contig:
+    input: results/spades/SRR5660045/contigs.fasta
+    output: results/blast/SRR5660045_blast.txt
+    jobid: 23
+    reason: Missing output files: results/blast/SRR5660045_blast.txt
+    wildcards: sample=SRR5660045
+    resources: tmpdir=/tmp
+
+
+[Fri Feb 27 20:08:27 2026]
+rule blast_longest_contig:
+    input: results/spades/SRR5660044/contigs.fasta
+    output: results/blast/SRR5660044_blast.txt
+    jobid: 22
+    reason: Missing output files: results/blast/SRR5660044_blast.txt
+    wildcards: sample=SRR5660044
+    resources: tmpdir=/tmp
+
+[Fri Feb 27 20:08:28 2026]
+Finished job 22.
+1 of 8 steps (12%) done
+Select jobs to execute...
+
+[Fri Feb 27 20:08:28 2026]
+rule contig_stats:
+    input: results/spades/SRR5660045/contigs.fasta
+    output: results/stats/SRR5660045_stats.txt
+    jobid: 16
+    reason: Missing output files: results/stats/SRR5660045_stats.txt
+    wildcards: sample=SRR5660045
+    resources: tmpdir=/tmp
+
+[Fri Feb 27 20:08:28 2026]
+Finished job 21.
+2 of 8 steps (25%) done
+[Fri Feb 27 20:08:28 2026]
+Finished job 20.
+3 of 8 steps (38%) done
+[Fri Feb 27 20:08:28 2026]
+Finished job 23.
+4 of 8 steps (50%) done
+Select jobs to execute...
+
+[Fri Feb 27 20:08:28 2026]
+rule contig_stats:
+    input: results/spades/SRR5660033/contigs.fasta
+    output: results/stats/SRR5660033_stats.txt
+    jobid: 8
+    reason: Missing output files: results/stats/SRR5660033_stats.txt
+    wildcards: sample=SRR5660033
+    resources: tmpdir=/tmp
+
+[Fri Feb 27 20:08:28 2026]
+Finished job 16.
+5 of 8 steps (62%) done
+[Fri Feb 27 20:08:28 2026]
+Finished job 8.
+6 of 8 steps (75%) done
+Select jobs to execute...
+
+[Fri Feb 27 20:08:28 2026]
+rule generate_report:
+    input: results/stats/SRR5660030_stats.txt, results/stats/SRR5660033_stats.txt, results/stats/SRR5660044_stats.txt, results/stats/SRR5660045_stats.txt, results/blast/SRR5660030_blast.txt, results/blast/SRR5660033_blast.txt, results/blast/SRR5660044_blast.txt, results/blast/SRR5660045_blast.txt
+    output: results/PipelineReport.txt
+    jobid: 1
+    reason: Missing output files: results/PipelineReport.txt; Input files updated by another job: results/blast/SRR5660033_blast.txt, results/stats/SRR5660045_stats.txt, results/stats/SRR5660033_stats.txt, results/blast/SRR5660044_blast.txt, results/blast/SRR5660045_blast.txt, results/blast/SRR5660030_blast.txt
+    resources: tmpdir=/tmp
+
+[Fri Feb 27 20:08:28 2026]
+Finished job 1.
+7 of 8 steps (88%) done
+Select jobs to execute...
+
+[Fri Feb 27 20:08:28 2026]
+localrule all:
+    input: results/PipelineReport.txt
+    jobid: 0
+    reason: Input files updated by another job: results/PipelineReport.txt
+    resources: tmpdir=/tmp
+
+[Fri Feb 27 20:08:28 2026]
+Finished job 0.
+8 of 8 steps (100%) done
+Complete log: .snakemake/log/2026-02-27T200826.994592.snakemake.log

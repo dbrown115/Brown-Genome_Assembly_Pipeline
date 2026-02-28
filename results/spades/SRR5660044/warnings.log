@@ -1,0 +1,4 @@
+
+=== Error correction and assembling warnings:
+ * 0:00:04.445     5M / 62M   WARN    General                 (kmer_coverage_model.cpp   : 327)   Valley value was estimated improperly, reset to 3
+======= Warnings saved to /home/dbrown35/hcmv_pipeline/Brown-Genome_Assembly_Pipeline/results/spades/SRR5660044/warnings.log
